@@ -1,0 +1,65 @@
+[
+  {
+    "category": "Python",
+    "title": "Python 教學",
+    "description": "JohnAxer 編寫的 Python 程式設計教材。",
+    "source": "JohnAxer · HackMD",
+    "url": "https://hackmd.io/@johnaxer/python"
+  },
+  {
+    "category": "C++",
+    "title": "C++ 教學",
+    "description": "JohnAxer 編寫的 C++ 程式設計教材。",
+    "source": "JohnAxer · HackMD",
+    "url": "https://hackmd.io/@johnaxer/cpp"
+  },
+  {
+    "category": "人工智慧",
+    "title": "人工智慧",
+    "description": "JohnAxer 整理的人工智慧教材。",
+    "source": "JohnAxer · HackMD",
+    "url": "https://hackmd.io/@johnaxer/ai"
+  },
+  {
+    "category": "演算法與資料結構",
+    "title": "演算法與資料結構",
+    "description": "JohnAxer 編寫的演算法與資料結構教材。",
+    "source": "JohnAxer · HackMD",
+    "url": "https://hackmd.io/@johnaxer/algorithm"
+  },
+  {
+    "category": "演算法與資料結構",
+    "title": "Hello 演算法",
+    "description": "閱讀繁體中文圖解與程式範例，認識陣列、鏈結串列、堆疊、佇列和樹。",
+    "source": "外部教材 · 《Hello 演算法》（作者：靳宇棟 / krahets）",
+    "url": "https://www.hello-algo.com/zh-hant/"
+  },
+  {
+    "category": "演算法與資料結構",
+    "title": "排序演算法視覺化",
+    "description": "在互動畫面中逐步比較氣泡排序、插入排序與合併排序的執行過程。",
+    "source": "外部教材 · VisuAlgo（英文）",
+    "url": "https://visualgo.net/en/sorting"
+  },
+  {
+    "category": "伺服器管理",
+    "title": "伺服器管理",
+    "description": "JohnAxer 整理的伺服器管理教材。",
+    "source": "JohnAxer · HackMD",
+    "url": "https://hackmd.io/@johnaxer/server"
+  },
+  {
+    "category": "網頁開發",
+    "title": "HTML、CSS、JavaScript",
+    "description": "JohnAxer 編寫的網頁開發教材。",
+    "source": "JohnAxer · HackMD",
+    "url": "https://hackmd.io/@johnaxer/web"
+  },
+  {
+    "category": "版本控制",
+    "title": "Git 教學",
+    "description": "JohnAxer 編寫的 Git 版本控制教材。",
+    "source": "JohnAxer · HackMD",
+    "url": "https://hackmd.io/@johnaxer/git"
+  }
+]

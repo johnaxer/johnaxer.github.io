@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="JohnAxer 的高中資訊科技教學網站，收錄 Python、C++、人工智慧、演算法與資料結構、網頁開發、Git、伺服器管理教材、開發專案與雜記。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JohnAxer｜資訊科技教學網站">
+  <meta property="og:description" content="高中資訊科技教學資源、人工智慧應用、開發專案與 JohnAxer 的雜記。">
+  <meta property="og:url" content="https://johnaxer.github.io/">
+  <link rel="canonical" href="https://johnaxer.github.io/">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./assets/site.js" defer></script>
+  <title>JohnAxer｜資訊科技教學網站</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">&gt;_</span>JohnAxer</a>
+      <nav aria-label="主要導覽">
+        <ul class="nav-list">
+          <li><a href="#top">首頁</a></li>
+          <li><a href="#about">關於我</a></li>
+          <li><a href="#resources">教學資源</a></li>
+          <li><a href="#projects">開發專案</a></li>
+          <li><a href="#articles">雜記</a></li>
+        </ul>
+      </nav>
+      <button class="theme-button" id="theme-toggle" type="button" aria-pressed="false" hidden>深色模式</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="role">高中資訊科技教師</p>
+          <h1>從寫程式開始，<br class="hero-break">理解資訊科技</h1>
+          <p class="hero-description">我是 JohnAxer。這裡整理高中資訊科技教學資源、人工智慧應用、開發專案與雜記，歡迎從感興趣的主題開始。</p>
+          <div class="hero-links">
+            <a class="button primary" href="#resources">瀏覽教學資源</a>
+            <a class="button secondary" href="#projects">查看開發專案</a>
+          </div>
+        </div>
+
+        <figure class="code-example">
+          <figcaption><span>課堂範例</span><span class="code-language">Python</span></figcaption>
+          <pre><code><span class="code-comment"># 找出大於或等於 60 的分數</span>
+scores = [<span class="code-number">72</span>, <span class="code-number">58</span>, <span class="code-number">91</span>]
+passed = []
+
+<span class="code-keyword">for</span> score <span class="code-keyword">in</span> scores:
+    <span class="code-keyword">if</span> score &gt;= <span class="code-number">60</span>:
+        passed.append(score)
+
+<span class="code-function">print</span>(passed)  <span class="code-comment"># [72, 91]</span></code></pre>
+        </figure>
+      </div>
+    </div>
+
+    <section class="wrap section about" id="about" aria-labelledby="about-title">
+      <img class="profile-avatar" src="./images/me.png" alt="張啟中（JohnAxer）的個人插畫" width="400" height="400" loading="lazy" decoding="async">
+      <div class="section-heading about-copy">
+        <h2 id="about-title">關於我</h2>
+        <p>我是張啟中（JohnAxer），目前在國立中興大學附屬高級中學教授資訊科技，曾擔任許多不重要的工作，是一個標準牛馬。</p>
+        <p>例如：普通型高中資訊科技領綱小組委員、數位學習資源中心執秘、教育部國教署數位推動辦公室執秘、高中適性入學諮詢委員、高中學習歷程專案小組組長、東海大學資工系兼任講師。</p>
+      </div>
+      <div class="about-expertise">
+        <h3>專業領域</h3>
+        <ul>
+          <li>高中資訊科技教學</li>
+          <li>數位學習與教育科技</li>
+          <li>AI 教學與應用</li>
+          <li>運算思維與程式設計</li>
+          <li>學習歷程檔案</li>
+          <li>高中入學與大學升學</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="resource-section" id="resources" aria-labelledby="resources-title">
+      <div class="wrap section">
+        <div class="section-heading">
+          <h2 id="resources-title">教學資源</h2>
+          <p>依主題瀏覽 JohnAxer 的教材、外部參考資料與互動練習。</p>
+        </div>
+        <div id="resource-filters" class="filters" role="group" aria-label="篩選教學資源" hidden></div>
+        <p class="status" id="resource-status" role="status"></p>
+        <ul class="resource-grid" id="resource-list"></ul>
+        <noscript><p>請啟用 JavaScript 以瀏覽教學資源清單。</p></noscript>
+        <section class="university-courses" aria-labelledby="university-title">
+          <h3 class="section-heading" id="university-title">我的大學課程教材</h3>
+          <ul class="resource-grid">
+            <li class="data-card">
+              <h4>資訊概論</h4>
+              <p>教材整理中</p>
+            </li>
+            <li class="data-card">
+              <h4>資料結構</h4>
+              <p>教材整理中</p>
+            </li>
+            <li class="data-card">
+              <h4>演算法</h4>
+              <p>教材整理中</p>
+            </li>
+            <li class="data-card">
+              <h4>編譯器</h4>
+              <p>教材整理中</p>
+            </li>
+            <li class="data-card">
+              <h4>系統程式</h4>
+              <p>教材整理中</p>
+            </li>
+            <li class="data-card">
+              <h4>工程統計學</h4>
+              <p>教材整理中</p>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="wrap section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">開發專案</h2>
+        <p>系統開發成果、專案網站與部署說明。</p>
+      </div>
+      <p class="status" id="project-status" role="status"></p>
+      <ul class="project-list" id="project-list"></ul>
+      <noscript><p>請啟用 JavaScript 以瀏覽專案清單，或前往 GitHub 個人頁面。</p></noscript>
+      <a class="work-link" href="https://github.com/johnaxer?tab=repositories">瀏覽 GitHub 公開儲存庫</a>
+    </section>
+
+    <section class="article-section" id="articles" aria-labelledby="articles-title">
+      <div class="wrap section">
+        <div class="section-heading">
+          <h2 id="articles-title">雜記</h2>
+        </div>
+        <ul class="article-list">
+          <li class="data-card">
+            <h3><a href="https://johnaxer.blogspot.com/">JohnAxer 的部落格</a></h3>
+            <p>在 Blogger 閱讀我的文章。</p>
+          </li>
+          <li class="data-card">
+            <h3><a href="https://speech.ntu.edu.tw/ntuspeech/Video/id-3715">生成式 AI 在教學上的應用：以高級中等學校為例</a></h3>
+            <p>112 年教育理論與實務對話研討會演講錄影。</p>
+            <p class="source">臺大演講網 · <time datetime="2023-11-17">2023 年 11 月 17 日</time></p>
+          </li>
+          <li class="data-card">
+            <h3><a href="https://reurl.cc/275l4v">拆解 AI 黑盒子，AI演算法的教學經驗分享</a></h3>
+            <p class="source">PDF · JohnAxer · <time datetime="2026-11-24">2026 年 11 月 24 日</time></p>
+          </li>
+          <li class="data-card">
+            <h3>其他文章</h3>
+            <p>文章整理中。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 JohnAxer</p>
+      <a class="footer-profile" href="https://github.com/johnaxer">
+        <img src="./images/me2.png" alt="張啟中的圖片" width="28" height="28" loading="lazy" decoding="async">
+        <span>GitHub 個人頁面</span>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

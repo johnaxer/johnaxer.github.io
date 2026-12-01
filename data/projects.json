@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Report 文件管理系統",
+    "description": "Report 是一個簡單的文件管理系統。管理者可自行上傳與管理文件，使用者可下載文件。系統支援 Google 認證與資料庫認證。",
+    "tags": ["Windows Server", "IIS", "ASP.NET Core","Blazor Server"],
+    "url": "https://github.com/johnaxer/Report"
+  },
+  {
+    "title": "IronAge 智慧無線網路存取管理系統",
+    "description": "讓使用者自行登記與管理行動裝置，並提供管理者集中設定無線網路存取規則、管理裝置及查閱使用紀錄的介面。",
+    "tags": ["ASP.NET Core", "Blazor Server", "FreeRADIUS", "Docker", "Nginx", "PHP"],
+    "url": "https://apgate.dali.tc.edu.tw/"
+  }
+]
